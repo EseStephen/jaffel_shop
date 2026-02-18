@@ -3,3 +3,6 @@ target/
 dbt_packages/
 logs/
 profiles.yml
+.use.yml
+dbt_bigquery/dbt-cloud-ese-b217b79b91c3.json
+dbt_bigquery/logs

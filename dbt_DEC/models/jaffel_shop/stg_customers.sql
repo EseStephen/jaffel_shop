@@ -3,4 +3,4 @@ select
         first_name,
         last_name
  
-    from dbt-cloud-ese.dbt.customers
+    from {{ source('dbt', 'customers') }}
